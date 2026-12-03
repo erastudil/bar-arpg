@@ -261,7 +261,7 @@ local function raiseWreck(heroID, featureID)
 		Spring.DestroyFeature(featureID)
 	end
 
-	local heroTeam = 0
+	local heroTeam = (Spring and Spring.GetUnitTeam and Spring.GetUnitTeam(heroID)) or 0
 	local minionID = nil
 	if Spring and Spring.CreateUnit then
 		minionID = Spring.CreateUnit(fork.unitDefName, fx, fy, fz, 0, heroTeam)

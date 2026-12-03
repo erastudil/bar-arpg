@@ -6,3 +6,8 @@ description = "Deterministic Procedural Map Generator, Heightfield Synthesizer &
 license = "GPL-2.0-or-later"
 
 [dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
