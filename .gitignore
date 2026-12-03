@@ -8,3 +8,9 @@
 .project
 *.code-workspace
 .lux
+# Secrets and credentials (code review 2026-12-03)
+.env
+.env.*
+*.pem
+*.key
+*credentials*

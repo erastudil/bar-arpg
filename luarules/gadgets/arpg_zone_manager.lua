@@ -122,12 +122,6 @@ function gadget:GameFrame(frame)
 	end
 end
 
-function gadget:RecvLuaMsg(msg, playerID)
-	if msg == "arpg:extract_now" then
-		advanceToNextZone()
-	end
-end
-
 GG = GG or {}
 GG.ARPG_ZoneManager = {
 	StartZone = startZone,
